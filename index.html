@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Remindlyx - The ultimate lexicon duel game for learning English and Arabic. Battle, compete, and master vocabulary.">
+    <title>Remindlyx | Master the Lexicon Duel</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Animation Libs -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="glass" style="position: fixed; top: 20px; left: 10%; right: 10%; height: 70px; display: flex; align-items: center; justify-content: space-between; padding: 0 40px; z-index: 1000;">
+        <div class="logo" style="display: flex; align-items: center; gap: 10px;">
+            <img src="assets/img/logo.png" alt="Remindlyx Logo" style="height: 40px;">
+            <span style="font-weight: 800; font-size: 1.2rem; letter-spacing: 1px;">REMINDLYX</span>
+        </div>
+        <div class="nav-links" style="display: flex; gap: 30px;">
+            <a href="#features" style="color: white; text-decoration: none; font-weight: 500;">Features</a>
+            <a href="#stats" style="color: white; text-decoration: none; font-weight: 500;">Stats</a>
+            <a href="#elite" style="color: #f1c40f; text-decoration: none; font-weight: 700;">Elite</a>
+            <a href="#support" style="color: white; text-decoration: none; font-weight: 500;">Support</a>
+            <a href="#dev" style="color: white; text-decoration: none; font-weight: 500;">Developer</a>
+        </div>
+        <a href="https://play.google.com/store/apps/details?id=com.benyoudz.remindlyx&hl=en-US&ah=SdVMADr4gD3l_EbdE8mGd9piaOc" class="btn btn-primary" style="padding: 10px 25px;">Download</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="animate__animated animate__fadeInLeft">The Lexicon Battle is On.</h1>
+            <p class="animate__animated animate__fadeInLeft" style="animation-delay: 0.2s;">
+                Challenge your friends in high-stakes vocabulary duels. Master English and Arabic through an addictive, competitive experience.
+            </p>
+            <div class="hero-btns animate__animated animate__fadeInLeft" style="animation-delay: 0.4s; display: flex; gap: 20px;">
+                <a href="https://play.google.com/store/apps/details?id=com.benyoudz.remindlyx&hl=en-US&ah=SdVMADr4gD3l_EbdE8mGd9piaOc" class="btn btn-primary">Join the Arena</a>
+                <a href="#features" class="btn glass" style="border: 1px solid var(--glass-border);">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image animate__animated animate__fadeInRight">
+            <img src="assets/img/mockup.png" alt="Remindlyx App Mockup">
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats">
+        <div class="stat-card glass">
+            <i data-lucide="zap" class="feature-icon"></i>
+            <h2 class="counter" data-target="50000">0</h2>
+            <p>Active Duels</p>
+        </div>
+        <div class="stat-card glass">
+            <i data-lucide="book-open" class="feature-icon"></i>
+            <h2 class="counter" data-target="10000">0</h2>
+            <p>Lexicon Words</p>
+        </div>
+        <div class="stat-card glass">
+            <i data-lucide="award" class="feature-icon"></i>
+            <h2 class="counter" data-target="100">0</h2>
+            <p>Daily Players</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-title">
+            <h2>Why Remindlyx?</h2>
+            <p>Education meets true competition.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card glass">
+                <div class="feature-icon"><i data-lucide="swords"></i></div>
+                <h3>Arena Mode</h3>
+                <p>Enter the real-time arena and face opponents globally. Every second counts in this battle of wits.</p>
+            </div>
+            <div class="feature-card glass">
+                <div class="feature-icon"><i data-lucide="languages"></i></div>
+                <h3>Bi-Lingual Mastery</h3>
+                <p>Seamlessly switch between English and Arabic. Perfect for language learners and experts alike.</p>
+            </div>
+            <div class="feature-card glass">
+                <div class="feature-icon"><i data-lucide="trending-up"></i></div>
+                <h3>Progression Path</h3>
+                <p>Complete checkpoints, unlock new levels, and track your vocabulary growth with detailed stats.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fun Section -->
+    <section class="features" style="background: linear-gradient(180deg, transparent, var(--bg-secondary));">
+        <div class="section-title">
+            <h2>Fun Stuff</h2>
+            <p>More than just a learning tool.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card glass">
+                <div class="feature-icon"><i data-lucide="users"></i></div>
+                <h3>Avatar System</h3>
+                <p>Customize your identity with unique avatars and show off your achievements to the community.</p>
+            </div>
+            <div class="feature-card glass">
+                <div class="feature-icon"><i data-lucide="qr-code"></i></div>
+                <h3>Scan & Duel</h3>
+                <p>Found a friend? Scan their QR code and start a local duel instantly. No lobby waiting needed.</p>
+            </div>
+            <div class="feature-card glass">
+                <div class="feature-icon"><i data-lucide="sparkles"></i></div>
+                <h3>Dynamic Tips</h3>
+                <p>AI-powered tips that adapt to your performance, helping you learn faster where you need it most.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support & Donation Section -->
+    <section id="support" class="features" style="background: rgba(255, 75, 92, 0.05);">
+        <div class="section-title">
+            <h2 style="color: #ff4b5c;">Support the Mission</h2>
+            <p>Help us keep the servers running and the lexicon expanding.</p>
+        </div>
+        <div class="features-grid" style="max-width: 800px; margin: 0 auto;">
+            <div class="feature-card glass" style="border-color: rgba(255, 75, 92, 0.3);">
+                <div class="feature-icon" style="background: rgba(255, 75, 92, 0.2); color: #ff4b5c;"><i data-lucide="credit-card"></i></div>
+                <h3>RedotPay</h3>
+                <p>Support via RedotPay ID:</p>
+                <code style="display: block; background: #000; padding: 10px; border-radius: 10px; margin-top: 10px; font-size: 1.2rem; color: #ff4b5c;">1902349181</code>
+            </div>
+            <div class="feature-card glass">
+                <div class="feature-icon" style="background: rgba(0, 210, 211, 0.2); color: #00d2d3;"><i data-lucide="mail"></i></div>
+                <h3>Donation Email</h3>
+                <p>Support via PayPal/Email:</p>
+                <code style="display: block; background: #000; padding: 10px; border-radius: 10px; margin-top: 10px; font-size: 0.9rem; color: #00d2d3;">youcef.benyamina@outlook.com</code>
+            </div>
+        </div>
+    </section>
+
+    <!-- Elite Access Section -->
+    <section id="elite" class="features">
+        <div class="section-title">
+            <h2 style="background: linear-gradient(to right, #f1c40f, #f39c12); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Elite Access</h2>
+            <p>The ultimate ad-free lexicon experience.</p>
+        </div>
+        <div class="glass" style="max-width: 600px; margin: 0 auto; padding: 40px; text-align: center; border: 2px solid #f1c40f;">
+            <div class="feature-icon" style="background: rgba(241, 196, 15, 0.2); color: #f1c40f; width: 100px; height: 100px; font-size: 2.5rem; margin-bottom: 30px;">
+                <i data-lucide="diamond"></i>
+            </div>
+            <h3 style="font-size: 2rem; margin-bottom: 20px;">Go Pro, Go Elite</h3>
+            <ul style="list-style: none; text-align: left; margin-bottom: 30px; display: inline-block;">
+                <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                    <i data-lucide="check-circle-2" style="color: #2ecc71;"></i> 100% Ad-Free Experience
+                </li>
+                <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                    <i data-lucide="check-circle-2" style="color: #2ecc71;"></i> Unlimited Hearts & Plays
+                </li>
+                <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                    <i data-lucide="check-circle-2" style="color: #2ecc71;"></i> Instant Cloud Synchronization
+                </li>
+                <li style="margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                    <i data-lucide="check-circle-2" style="color: #2ecc71;"></i> Create up to 15 Online Arenas
+                </li>
+            </ul>
+            <br>
+            <a href="https://play.google.com/store/apps/details?id=com.benyoudz.remindlyx&hl=en-US&ah=SdVMADr4gD3l_EbdE8mGd9piaOc" class="btn btn-primary" style="background: linear-gradient(to right, #f1c40f, #f39c12); box-shadow: 0 10px 20px rgba(241, 196, 15, 0.3);">Get Elite in App</a>
+        </div>
+    </section>
+
+    <!-- Developer Section -->
+    <section id="dev" class="dev-section">
+        <div class="dev-container">
+            <div class="dev-image">
+                <img src="assets/img/avatar.png" alt="Developer Avatar">
+            </div>
+            <div class="dev-info">
+                <h3>YOUCEF BENYAMINA</h3>
+                <p style="color: var(--secondary); font-weight: 700; margin-bottom: 10px;">Elite Architect & Lead Developer</p>
+                <p>Every line of RemindLyx was written with obsession and rigorous work ethics. I develop apps not just for functionality, but to inspire. My focus is on creating fun, high-entropy experiences that are genuinely useful. I push the boundaries of UI/UX to deliver industrial-grade performance in every project.</p>
+                <div style="margin-top: 20px; display: flex; gap: 15px;">
+                    <a href="https://github.com/benyoudz" target="_blank" style="color: var(--secondary);"><i data-lucide="github"></i></a>
+                    <a href="https://www.linkedin.com/in/youcef-benyamina/" target="_blank" style="color: var(--secondary);"><i data-lucide="linkedin"></i></a>
+                    <a href="mailto:youcef.benyamina@outlook.com" style="color: var(--secondary);"><i data-lucide="mail"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo-footer">
+            <img src="assets/img/logo.png" alt="Remindlyx Logo">
+            <p style="font-weight: 800;">REMINDLYX</p>
+        </div>
+        <p style="color: var(--text-dim); margin-top: 20px;">&copy; 2026 Remindlyx Official. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
